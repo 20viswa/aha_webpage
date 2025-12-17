@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+        }
+
+        .h2 {
+            color: white;
+        }
+
+        .navbar {
+            background-color: black;
+            display: flex;
+            padding: 20px;
+            justify-content: space-evenly;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            font-family: sans-serif;
+        }
+
+        .navbar a img {
+            width: 7%;
+            vertical-align: middle;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            margin: 0px 10px;
+            color: white;
+            cursor: pointer;
+            margin-left: 20px;
+        }
+
+        .home-page button {
+            background-color: orangered;
+            color: white;
+            padding: 5px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .home-page select {
+            background-color: inherit;
+            color: white;
+            padding: 5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .home-page i {
+            background-color: inherit;
+            border: 5px;
+            border-radius: 50%;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .container img {
+            width: 24.6%;
+            margin: auto;
+            gap: inherit;
+            border-radius: 10px;
+        }
+
+        .container h2 {
+            color: white;
+        }
+
+        .container img:hover {
+            transform: scale(1.04);
+        }
+
+        .movies {
+            width: 50%;
+            padding: 4px;
+            margin-right: 0;
+        }
+
+        .see-more {
+            width: 50%;
+            padding: 4px;
+            margin-left: 0;
+            margin-top: 4.4%;
+        }
+        .image img{
+            width: 100%;
+            margin-top: 4%;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="web-page">
+            <a href="">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXBkjTPHn16YkZp4tS9Hn3x-Jc7sAd7_dMmg&s"
+                    alt="">
+            </a>
+            <a href="">Home</a>
+            <a href="">Movies</a>
+            <a href="">Shows</a>
+            <a href="">Telugu Indian Idol</a>
+            <a href="">Watch for Free</a>
+            <a href="">Offers</a>
+            <a href="">My aha</a>
+        </div>
+        <div class="home-page">
+            <a href="">
+                <i class="fa-solid fa-magnifying-glass"> </i>
+            </a>
+            <select>
+                <option value="">Telugu</option>
+            </select>
+            <a href="">
+                <button>Subscribe Now</button>
+            </a>
+            <a href="">
+                <i class="fa-solid fa-user"></i>
+                Sign In
+            </a>
+        </div>
+    </nav>
+
+    <div class="image">
+        <a href="">
+            <img src="https://img.airtel.tv/unsafe/fit-in/1600x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/AHA/MOVIE/657c4034a9540e6b3ede84a0/images/0-16x9.jpg?o=production"
+                alt="">
+        </a>
+    </div>
+    <div class="container">
+        <div class="movies">
+            <h2>New Releases</h2>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/48C7DB18-7A84-46DE-9936-A7A69E681F9D/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:34:02Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/AFDC24AC-9C7D-46B3-9289-E943B459E125/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:32:33Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/2427F26E-0FDA-40E5-BC8E-0E9123954A6D/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:35:03Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/22D9E841-D008-4F3F-9C3D-06C306209E9A/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:31:31Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+        <div class="see-more">
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/32353B67-FE27-44A5-8C0D-592B7611584B/0-2x3.jpg?width=305&updatedTime=2025-12-11T12:32:54Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/079E9AC4-A38B-4EA8-AD6C-071CE57ADA52/0-2x3.jpg?width=305&updatedTime=2025-12-04T05:12:21Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/3C27CB3F-FA5C-470A-9F4F-D573D6E20D11/0-2x3.jpg?width=305&updatedTime=2025-12-01T11:34:42Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/D9404455-C72F-4A8B-BDFD-E8C0A60BD57D/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:38:01Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <div class="movies">
+            <h2>Recently Added</h2>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/E2297E85-BA02-408A-ACD3-0995B158B395/0-2x3.jpg?width=305&updatedTime=2025-12-12T17:36:02Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/AF830C49-7AC0-4F5D-BD3A-6E04E54B72D5/0-2x3.jpg?width=305&updatedTime=2025-12-11T13:12:23Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/E3D40886-B5B4-4C4B-A1E6-9D323EFF3E17/0-2x3.jpg?width=305&updatedTime=2025-11-07T13:18:38Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/0A8C06ED-A4A9-4DFC-A7F9-40213682F781/0-2x3.jpg?width=305&updatedTime=2025-12-01T13:21:14Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+        <div class="see-more">
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/DB256170-563E-4A94-92B3-BC98CA1D6AF2/0-2x3.jpg?width=305&updatedTime=2025-11-21T13:16:39Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/33BCD92A-24A7-45CD-B821-FE523D78EBB8/0-2x3.jpg?width=305&updatedTime=2025-11-21T13:19:39Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/54A388E2-A9ED-4222-8553-8197B64033A2/0-2x3.jpg?width=305&updatedTime=2025-12-16T10:30:37Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/DE869025-F888-44E7-BC98-01BB282CC045/0-2x3.jpg?width=305&updatedTime=2025-11-13T12:37:57Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+
+    </div>
+
+    <div class="container">
+        <div class="movies">
+            <h2>Trending on 10</h2>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/22D9E841-D008-4F3F-9C3D-06C306209E9A/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:31:31Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/1D67B609-AC68-4A94-B80E-D0B8437B5519/0-9x16.jpg?width=305&updatedTime=2025-12-16T09:08:04Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/AFDC24AC-9C7D-46B3-9289-E943B459E125/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:32:33Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/48C7DB18-7A84-46DE-9936-A7A69E681F9D/0-9x16.jpg?width=305&updatedTime=2025-12-15T06:30:29Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+        <div class="see-more">
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/2427F26E-0FDA-40E5-BC8E-0E9123954A6D/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:35:03Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/E2297E85-BA02-408A-ACD3-0995B158B395/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:36:02Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/D9404455-C72F-4A8B-BDFD-E8C0A60BD57D/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:38:01Z&dt=Web"
+                    alt="">
+            </a>
+            <a href="">
+                <img src="https://image-resizer-cloud-api-ahacms.akamaized.net/image/712068B3-8ABB-4771-B8E0-79D678982493/0-9x16.jpg?width=305&updatedTime=2025-12-12T17:40:02Z&dt=Web"
+                    alt="">
+            </a>
+        </div>
+
+    </div>
+</body>
+
+</html>
